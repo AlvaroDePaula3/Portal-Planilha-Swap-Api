@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Portal Gestão Planilhas SWAP </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="grupo-data">
+            <label for="filtroData">Carregar a partir de:</label>
+            <input type="date" id="filtroData">
+        </div>
+
+        <input type="file" id="inputExcel" accept=".xlsx" hidden>
+        <button class="botaoCarregarArquivo" id="btnCarregarArquivo">Carregar arquivo</button>
+        <button class="botaoBaixarArquivo" id="btnBaixarArquivo">Baixar arquivo</button>
+    </nav>
+
+    <!-- Área Superior: Gráfico de pizza e dropdown com checkbox -->
+     <section class="painel-grafico">
+        <div class="controle-graficos">
+            <h3>Análise por colunas</h3>
+            <div class="dropdown-checkbox" id="dropdownColunas">
+                <button type="button" class="dropdown-btn" id="btnAbrirDropdown">
+                    Selecionar Colunas para Agrupar
+                </button>
+                <!-- A divisória abaixo vai ser inserida automaticamente com o JS
+                 são 22 colunas-->
+                <div class="dropdown-lista" id="listaCheckboxes">
+                </div>
+            </div>
+        </div>
+        
+        <!--A divisória abaixo terá o código do gráfico de pizza -->
+        <div class="canvas-container">
+            <canvas id="graficoPizza"></canvas>
+        </div>
+     </section>
+     <main class="divisoriaMain">
+        <div class="tabela-wrapper">
+            <table class="tabelaDoExcel">
+                <thead>
+                    <tr>
+                        <th>FAIXA DE TEMPO</th>
+                        <th>TEMPO</th>
+                        <th>Ticket</th>
+                        <th>Categoria DWDM</th>
+                        <th>Linha TA</th>
+                        <th>DWDM Linha</th>
+                        <th>Trecho</th>
+                        <th>Operadora/Provedor</th>
+                        <th>Chamado ABR</th>
+                        <th>Tipo Alarme</th>
+                        <th>Tipo Falha</th>
+                        <th>Tipo Bilhete</th>
+                        <th>Status</th>
+                        <th>UF</th>
+                        <th>Localidade</th>
+                        <th>Regional</th>
+                        <th>UF B</th>
+                        <th>Localidade B</th>
+                        <th>Reg. Destino</th>
+                        <th>Sites</th>
+                        <th>Grupo Resp. DWDM Linha</th>
+                        <th>Ticket Raiz</th>
+                        <th>Ticket Último Raiz</th>
+                        <th>Ticket Referência</th>
+                        <th>Data Criação</th>
+                        <th>Data Apresentação</th>
+                        <th>Faixa</th>
+                        <th>Idade</th>
+                        <th>SLA Hora</th>
+                    </tr>
+                </thead>
+                <tbody id="corpoTabela"></tbody>
+            </table>
+        </div>
+     </main>
+
+     <script src="script.js"></script>
+</body>
+</html>
