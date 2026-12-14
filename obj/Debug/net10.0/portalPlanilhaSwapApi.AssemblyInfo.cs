@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("portalPlanilhaSwapApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dd083ffc26d175005662acbd1b9ed862f1bafce9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1cb3c5b9453ba22894847e2e6fa1bbe100d93430")]
 [assembly: System.Reflection.AssemblyProductAttribute("portalPlanilhaSwapApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("portalPlanilhaSwapApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
