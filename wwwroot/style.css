@@ -1,0 +1,182 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Vivo Type', 'Segoe UI', sans-serif;
+}
+
+body{
+    background-color: #f4f5f7;
+    color: #1c1c1e;
+}
+
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    min-height: 12vh;
+    padding: 15px 30px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.grupo-data{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    color: #471B53;
+}
+
+.grupo-data input[type="date"]{
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    outline: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.grupo-data input[type="date"]:focus{
+    border-color: #471B53;
+}
+
+.botaoCarregarArquivo,
+.botaoBaixarArquivo{
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    height: 46px;
+    min-width: 165px;
+    padding: 0 20px;
+    border-radius: 12px;
+    color: #ffffff;
+    background-color: #471B53;
+    border: none;
+    font-weight: 600;
+    font-size: 14px;
+    box-shadow: 0 4px 10px rgba(71, 27, 83, 0.25);
+    transition: 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.botaoCarregarArquivo:hover,
+.botaoBaixarArquivo:hover {
+    background-color: #5e246e;
+    transform: translateY(-2px);
+}
+
+.botaoCarregarArquivo:active,
+.botaoBaixarArquivo:active{
+    transform: scale(0.96);
+}
+
+.painel-grafico{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 20px 40px;
+    background-color: #f8f8fa;
+    border-bottom: 2px solid #eaeaea;
+}
+
+.controle-graficos h3{
+    color: #471B53;
+    margin-bottom: 6px;
+}
+
+.dropdown-checkbox{
+    position: relative;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.dropdown-btn{
+    padding: 10px 16px;
+    background-color: #471B53;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.dropdown-btn:hover{
+    background-color: #5e246e;
+}
+
+.dropdown-lista{
+    display: none;
+    position: absolute;
+    background-color: #ffffff;
+    min-width: 260px;
+    max-height: 240px;
+    overflow-y: auto;
+    border: 1px solid #cccccc;
+    border-radius: 12px;
+    padding: 10px;
+    z-index: 100;
+}
+
+.dropdown-lista.aberto{
+    display: block;
+}
+
+.dropdown-lista label{
+    display: block;
+    padding: 4px 0;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.dropdown-lista label:hover {
+    background-color: #f3e8ff;
+}
+
+.canvas-container{
+    width: 320px;
+    height: 260px;
+}
+
+.tabela-wrapper{
+    width: 100%;
+    overflow-x: auto;
+    padding: 20px;
+}
+
+.tabelaDoExcel {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.tabelaDoExcel th{
+    background-color: #471B53;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 12px 14px;
+    white-space: nowrap;
+    text-align: center;
+}
+
+.tabelaDoExcel td{
+    padding: 10px 14px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 13px;
+    white-space: nowrap;
+    text-align: center;
+    color: #334155;
+}
+
+.tabelaDoExcel tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.tabelaDoExcel tbody tr:hover {
+    background-color: #f3e8ff;
+}
