@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "MX4xWFh6XIo=",
+  "dgSpecHash": "o5EmPNnOAA0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Portal-Planilha-Swap-Api-main\\portalPlanilhaSwapApi\\portalPlanilhaSwapApi.csproj",
+  "projectFilePath": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\planilhaSwap\\portalPlanilhaSwapApi\\portalPlanilhaSwapApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\alvar\\.nuget\\packages\\closedxml\\0.105.1\\closedxml.0.105.1.nupkg.sha512",
     "C:\\Users\\alvar\\.nuget\\packages\\closedxml.parser\\2.0.0\\closedxml.parser.2.0.0.nupkg.sha512",

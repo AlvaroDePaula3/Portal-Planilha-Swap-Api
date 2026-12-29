@@ -852,11 +852,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Portal-Planilha-Swap-Api-main\\portalPlanilhaSwapApi\\portalPlanilhaSwapApi.csproj",
+      "projectUniqueName": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\planilhaSwap\\portalPlanilhaSwapApi\\portalPlanilhaSwapApi.csproj",
       "projectName": "portalPlanilhaSwapApi",
-      "projectPath": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Portal-Planilha-Swap-Api-main\\portalPlanilhaSwapApi\\portalPlanilhaSwapApi.csproj",
+      "projectPath": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\planilhaSwap\\portalPlanilhaSwapApi\\portalPlanilhaSwapApi.csproj",
       "packagesPath": "C:\\Users\\alvar\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Portal-Planilha-Swap-Api-main\\portalPlanilhaSwapApi\\obj\\",
+      "outputPath": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\planilhaSwap\\portalPlanilhaSwapApi\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
