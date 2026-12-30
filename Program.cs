@@ -23,5 +23,7 @@ using(var escopo = app.Services.CreateScope())
 }
 
 app.UseCors("PermitirFrontend");
+app.UseDefaultFiles();
+app.UseStaticFiles();
 app.MapControllers();
 app.Run();
