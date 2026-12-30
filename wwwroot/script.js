@@ -1,5 +1,5 @@
 //NÃO ESQUEÇA DE TROCAR A URL COM BASE NA API QUANDO DER dotnet run
-const API_BASE_URL = "http://planilha-swap-vivo.runasp.net/";
+const API_BASE_URL = "/api/tickets";
 
 
 const COLUNAS_PLANILHA = [
